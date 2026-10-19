@@ -1,8 +1,8 @@
 class Filedrawer < Formula
   desc "File manager for macOS with tabs, two panes, a typed address bar and a task pane"
   homepage "https://github.com/pratherbytecraft/filedrawer"
-  url "https://registry.npmjs.org/filedrawer/-/filedrawer-0.2.3.tgz"
-  sha256 "bfaa24f74a13143697e39190671a5b5fdb17ebb7cc339f5a3d6e67ad38a3e554"
+  url "https://registry.npmjs.org/filedrawer/-/filedrawer-0.2.4.tgz"
+  sha256 "6a260c9833da70b0c13ed7bf7e28bb82d0cda4e8b58f04f777e1235740993ca6"
   license :cannot_represent
 
   depends_on :macos
